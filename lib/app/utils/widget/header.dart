@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:ionicons/ionicons.dart';
 import 'package:task_management_app/app/routes/app_pages.dart';
+import 'package:task_management_app/app/utils/style/AppColors.dart';
 
 class header extends StatelessWidget {
   const new({
@@ -29,14 +30,14 @@ class header extends StatelessWidget {
                   "Task Management",
                   style: TextStyle(
                     fontSize: 30,
-                    color: Colors.brown,
+                    color: Appcolors.primaryText,
                   ),
                 ),
                 Text(
                   "Manage Task made with friends",
                   style: TextStyle(
                     fontSize: 16,
-                    color: Colors.brown,
+                    color: Appcolors.primaryText,
                   ),
                 ),
               ],
@@ -58,11 +59,11 @@ class header extends StatelessWidget {
                   ),
                   focusedBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(30),
-                    borderSide: BorderSide(color: Colors.brown),
+                    borderSide: BorderSide(color: Appcolors.primaryText),
                   ),
                   prefixIcon: Icon(
                     Icons.search,
-                    color: Colors.brown,
+                    color: Appcolors.primaryText,
                   ),
                   hintText: 'Search',
                 ),
@@ -71,7 +72,7 @@ class header extends StatelessWidget {
             const SizedBox(width: 20),
             const Icon(
               Ionicons.notifications,
-              color: Colors.brown,
+              color: Appcolors.primaryText, size: 30,
             ),
             const SizedBox(width: 20),
             GestureDetector(
@@ -95,12 +96,13 @@ class header extends StatelessWidget {
                 children: [
                   const Text(
                     'Sign Out',
-                    style: TextStyle(color: Colors.brown),
+                    style: TextStyle(color: Appcolors.primaryText, fontSize: 20,),
                   ),
                   const SizedBox(width: 5),
                   const Icon(
                     Ionicons.logOutOutline,
-                    color: Colors.brown,
+                    color: Appcolors.primaryText,
+                    size: 30,
                   ),
                 ],
               ),

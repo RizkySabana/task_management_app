@@ -11,7 +11,7 @@ class LoginView extends GetView<LoginController> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.lightGreen[700],
+      backgroundColor: const Color(0xFF689F38),
       body: Container(
         margin: context.isPhone
             ? EdgeInsets.all(Get.width * 0.1)

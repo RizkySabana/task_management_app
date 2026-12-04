@@ -3,6 +3,7 @@ import 'package:get/get.dart';
 import 'package:get/state_manager.dart';
 import 'package:ionicons/ionicons.dart';
 import 'package:task_management_app/app/routes/app_pages.dart';
+import 'package:task_management_app/app/utils/style/AppColors.dart';
 
 class SideBar extends StatelessWidget {
   const new({super.key});
@@ -13,7 +14,7 @@ class SideBar extends StatelessWidget {
       elevation: 0,
       child: Container(
         height: Get.height,
-        color: Colors.lightGreen[700],
+        color: Appcolors.primaryBg,
         child: SingleChildScrollView(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.start,
@@ -46,14 +47,14 @@ class SideBar extends StatelessWidget {
                             Get.currentRoute == '/home'
                                 ? Ionicons.desktop
                                 : Ionicons.desktopOutline,
-                            color: Colors.brown,
+                            color: Appcolors.primaryText,
                             size: 30,
                           ),
                         ),
                         SizedBox(height: 5),
                         Text(
                           'Home',
-                          style: TextStyle(color: Colors.brown, fontSize: 16),
+                          style: TextStyle(color: Appcolors.primaryText, fontSize: 16),
                         ),
                       ],
                     ),
@@ -80,14 +81,14 @@ class SideBar extends StatelessWidget {
                             Get.currentRoute == '/task'
                                 ? Ionicons.cube
                                 : Ionicons.cubeOutline,
-                            color: Colors.brown,
+                            color: Appcolors.primaryText,
                             size: 30,
                           ),
                         ),
                         SizedBox(height: 5),
                         Text(
                           'Task',
-                          style: TextStyle(color: Colors.brown, fontSize: 16),
+                          style: TextStyle(color: Appcolors.primaryText, fontSize: 16),
                         ),
                       ],
                     ),
@@ -114,14 +115,14 @@ class SideBar extends StatelessWidget {
                             Get.currentRoute == '/friends'
                                 ? Ionicons.heart
                                 : Ionicons.heartOutline,
-                            color: Colors.brown,
+                            color: Appcolors.primaryText,
                             size: 30,
                           ),
                         ),
                         SizedBox(height: 5),
                         Text(
                           'Friends',
-                          style: TextStyle(color: Colors.brown, fontSize: 16),
+                          style: TextStyle(color: Appcolors.primaryText, fontSize: 16),
                         ),
                       ],
                     ),
@@ -148,14 +149,14 @@ class SideBar extends StatelessWidget {
                             Get.currentRoute == '/profile'
                                 ? Ionicons.person
                                 : Ionicons.personOutline,
-                            color: Colors.brown,
+                            color: Appcolors.primaryText,
                             size: 30,
                           ),
                         ),
                         SizedBox(height: 5),
                         Text(
                           'Profile',
-                          style: TextStyle(color: Colors.brown, fontSize: 16),
+                          style: TextStyle(color: Appcolors.primaryText, fontSize: 16),
                         ),
                       ],
                     ),
