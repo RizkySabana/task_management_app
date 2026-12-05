@@ -2,16 +2,23 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:ionicons/ionicons.dart';
 import 'package:task_management_app/app/routes/app_pages.dart';
+import 'package:task_management_app/app/utils/style/AppColors.dart';
 
 class header extends StatelessWidget {
-  const new({super.key});
+  const new({
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {
     return SizedBox(
       height: Get.height * 0.1,
       child: Padding(
-        padding: const EdgeInsets.only(left: 40, right: 40, top: 20),
+        padding: const EdgeInsets.only(
+          left: 40,
+          right: 40,
+          top: 20,
+        ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
@@ -21,11 +28,17 @@ class header extends StatelessWidget {
               children: [
                 Text(
                   "Task Management",
-                  style: TextStyle(fontSize: 30, color: Colors.brown),
+                  style: TextStyle(
+                    fontSize: 30,
+                    color: Appcolors.primaryText,
+                  ),
                 ),
                 Text(
                   "Manage Task made with friends",
-                  style: TextStyle(fontSize: 16, color: Colors.brown),
+                  style: TextStyle(
+                    fontSize: 16,
+                    color: Appcolors.primaryText,
+                  ),
                 ),
               ],
             ),
@@ -36,28 +49,39 @@ class header extends StatelessWidget {
                 decoration: InputDecoration(
                   filled: true,
                   fillColor: Colors.orange[50],
-                  contentPadding: EdgeInsets.only(left: 40, right: 10),
+                  contentPadding: EdgeInsets.only(
+                    left: 40,
+                    right: 10,
+                  ),
                   enabledBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(30),
                     borderSide: BorderSide(color: Colors.grey),
                   ),
                   focusedBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(30),
-                    borderSide: BorderSide(color: Colors.brown),
+                    borderSide: BorderSide(color: Appcolors.primaryText),
                   ),
-                  prefixIcon: Icon(Icons.search, color: Colors.brown),
+                  prefixIcon: Icon(
+                    Icons.search,
+                    color: Appcolors.primaryText,
+                  ),
                   hintText: 'Search',
                 ),
               ),
             ),
             const SizedBox(width: 20),
-            const Icon(Ionicons.notifications, color: Colors.brown),
+            const Icon(
+              Ionicons.notifications,
+              color: Appcolors.primaryText, size: 30,
+            ),
             const SizedBox(width: 20),
             GestureDetector(
               onTap: () {
                 Get.defaultDialog(
                   title: 'Sign Out',
-                  content: Text('Are you sure you want to sign out?'),
+                  content: Text(
+                    'Are you sure you want to sign out?',
+                  ),
                   cancel: ElevatedButton(
                     onPressed: () => Get.back(),
                     child: Text('Cancel'),
@@ -70,9 +94,16 @@ class header extends StatelessWidget {
               },
               child: Row(
                 children: [
-                  const Text('Sign Out', style: TextStyle(color: Colors.brown)),
+                  const Text(
+                    'Sign Out',
+                    style: TextStyle(color: Appcolors.primaryText, fontSize: 20,),
+                  ),
                   const SizedBox(width: 5),
-                  const Icon(Ionicons.logOutOutline, color: Colors.brown),
+                  const Icon(
+                    Ionicons.logOutOutline,
+                    color: Appcolors.primaryText,
+                    size: 30,
+                  ),
                 ],
               ),
             ),
